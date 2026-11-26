@@ -20,7 +20,7 @@ Apps that score your speaking only grade *how* you talk. Reading apps never ask 
 ```
  Topic ─► Substack search ─► AI picks the most arguable, ~5-min free essay
                                         │
-                              Read (5:00 timer) + word bank
+                  Read (no timer, nudges at 5/10/15 min) + word bank
                                         │
                          Speak 60s (pick a mode: summarise / argue
                          against / explain to a 12-year-old / connect)
@@ -65,7 +65,7 @@ Open http://localhost:3000 in Chrome or Edge and allow the microphone.
 
 ## Tech
 
-- **Next.js 15 (App Router) + TypeScript.** No UI framework; hand-written CSS with light and dark themes.
+- **Next.js 15 (App Router) + TypeScript.** No UI framework; hand-written CSS in a pink, Stimuler-style theme.
 - **Substack's public JSON endpoints**, called server-side, to search posts by topic. Results are filtered to free posts of ~650–1,700 words and the article text is cleaned with `sanitize-html`.
 - **Gemini (free tier)** through its REST API with JSON-schema output, split across two tiers:
   - a *fast* model (Flash-Lite, minimal thinking) for verbatim transcription (about 3 seconds for a 60-second take), choosing the article, and the word bank;
